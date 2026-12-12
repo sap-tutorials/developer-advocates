@@ -1,0 +1,58 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+In "Harness AI for Blogging," Moshe repeats a personal motto that he added to his LinkedIn profile and later saw reflected back when AI tools described him. What is that motto?
+
+###Match
+@stored-in-ims
+[ ] Together we grow
+[ ] Share, learn, repeat
+[ ] Build in public
+[ ] Community first, always
+[VALIDATE_1]
+
+
+[VALIDATE_1]
+###Rule
+text
+
+###Question
+Moshe walks through the SAP Community AI guidelines for using AI tools in your content. Name at least two of the responsibilities he describes (for example, around transparency, accuracy, or ownership).
+
+###Match
+@stored-in-ims
+###Grading
+ai-judged
+[VALIDATE_1]
+
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+In the "Walk-and-Talk" session, Bluebeard (Josh Bentley) says you do NOT need an expensive setup, but he does recommend investing in one specific piece of equipment for better audio when filming outdoors. What is it?
+
+###Match
+@stored-in-ims
+[ ] A good wireless microphone
+[ ] A professional studio
+[ ] A green screen
+[ ] A gimbal stabilizer
+[VALIDATE_2]
+
+
+[VALIDATE_2]
+###Rule
+text
+
+###Question
+Bluebeard argues that a successful Walk-and-Talk video doesn't require production polish. In your own words, what does he say actually matters most when you show up to record?
+
+###Match
+@stored-in-ims
+###Grading
+ai-judged
+[VALIDATE_2]

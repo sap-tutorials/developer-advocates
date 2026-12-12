@@ -1,0 +1,11 @@
+[VALIDATE_1]
+###Rule
+exact-match
+
+###Question
+
+###Match
+@stored-in-ims
+[VALIDATE_1]
+
+

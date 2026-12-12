@@ -1,0 +1,29 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What is NOT one of the SAP Business Data Cloud capabilities?
+
+###Match
+@stored-in-ims
+[ ] SAP Joule Work
+[ ] SAP Analytics Cloud
+[ ] SAP HANA Cloud
+[ ] SAP Databricks
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following represent data as columns?
+
+###Match
+@stored-in-ims
+[ ] Apache Arrow
+[ ] Apache Parquet
+[ ] CSV
+[ ] JDBC
+[VALIDATE_2]

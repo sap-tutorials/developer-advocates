@@ -1,0 +1,42 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which functionalities of API Management capability are used run the tutorial scenario?
+
+###Match
+@stored-in-ims
+[ ] API Composition
+[ ] Integration Flows
+[ ] MCP Servers
+[ ] API Artifact
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+In the session "Your Agent Wants to Call SAP. Now What?". The first demo call an SAP S/4HANA Cloud API, which one is it?
+
+###Match
+@stored-in-ims
+[ ] Sales Orders
+[ ] Purchase Orders
+[ ] Business Partners
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What is Agentic Enterprise Automation?
+
+###Match
+@stored-in-ims
+[ ] An automation capability within Joule Studio to enable process orchestration
+[ ] A new service on the SAP Business AI Platform to complement SAP Integration Suite and SAP Signavio
+[ ] A guiding principle for designing, running, and governing end-to-end automation on one unified platform.
+[VALIDATE_3]

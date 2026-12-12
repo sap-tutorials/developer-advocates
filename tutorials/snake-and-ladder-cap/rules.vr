@@ -1,0 +1,119 @@
+[VALIDATE_13]
+###Rule
+single-choice
+
+###Question
+In your service, why is `@flow.status: turnStatus` placed on the `Players` projection rather than on `GameSessions`?
+
+###Match
+@stored-in-ims
+[ ] Each player is an independent state machine — one player can be Playing while others are Waiting
+[ ] `@flow.status` can only be placed on entities that have a UUID primary key
+[ ] `GameSessions` already has a `sessionStatus` field, so a second `@flow.status` would conflict
+[ ] The `TurnStatus` type is defined in the same file as `Players`, so it must annotate that entity
+[VALIDATE_13]
+
+[VALIDATE_14]
+###Rule
+single-choice
+
+###Question
+A client calls `confirmMove` (annotated `@from: [ #Moving ]`) on a player whose `turnStatus` is still `#Playing`. What does CAP do?
+
+###Match
+@stored-in-ims
+[ ] Rejects the call before the handler runs, because `#Playing` is not in the action's `@from` list
+[ ] Runs the handler, then rolls the transaction back afterwards
+[ ] Transitions the player to `#Moving` first, then runs the handler
+[ ] Allows it — `@from` only documents intent and is not enforced at runtime
+[VALIDATE_14]
+
+[VALIDATE_15]
+###Rule
+single-choice
+
+###Question
+You called `rollDice` twice in a row without calling `confirmMove` between them. Which HTTP status code did CAP return on the second call?
+
+###Match
+@stored-in-ims
+[ ] 400 Bad Request
+[ ] 403 Forbidden
+[ ] 409 Conflict
+[ ] 422 Unprocessable Entity
+[VALIDATE_15]
+
+[VALIDATE_16]
+###Rule
+single-choice
+
+###Question
+Your `rollDice` handler never assigns `turnStatus`, yet the player ends in `#Moving` after a successful roll. What causes the status to change?
+
+###Match
+@stored-in-ims
+[ ] CAP applies the `@to: #Moving` transition automatically once the handler returns without throwing
+[ ] The OData client must send a follow-up PATCH to set `turnStatus`
+[ ] The `@readonly` annotation defaults `turnStatus` to `#Moving`
+[ ] A database trigger defined in `schema.cds` updates it
+[VALIDATE_16]
+
+[VALIDATE_17]
+###Rule
+single-choice
+
+###Question
+After `blockPlayer` transitions a player to `#Blocked`, calling `unblockPlayer` (annotated with `@to: $flow.previous`) restores the player's status. What state does the player return to?
+
+###Match
+@stored-in-ims
+[ ] The status the player held immediately before transitioning to `#Blocked` (in this flow, `#Moving`)
+[ ] Always `#Waiting` — `$flow.previous` is a shorthand for the first state in the enum
+[ ] Always `#Playing` — the state before the blocked player's turn began
+[ ] `$flow.previous` has no defined behaviour and the status is unchanged
+[VALIDATE_17]
+
+[VALIDATE_18]
+###Rule
+single-choice
+
+###Question
+`GameSessions` uses `@flow.status: sessionStatus` (`Lobby → InProgress → Complete`), independent of each player's `turnStatus`. Immediately after a session is created and before `startGame` runs, what is its `sessionStatus`?
+
+###Match
+@stored-in-ims
+[ ] `#Lobby` — the schema declares `sessionStatus : SessionStatus default #Lobby`
+[ ] `#InProgress` — a session starts running as soon as it is created
+[ ] `#Waiting` — sessions reuse the `Players` turn-status enum
+[ ] `null` until the first player rolls the dice
+[VALIDATE_18]
+
+[VALIDATE_19]
+###Rule
+single-choice
+
+###Question
+On the `Players` projection, `position` and `turnStatus` are marked `@readonly`. How can an OData client change a player's `turnStatus`?
+
+###Match
+@stored-in-ims
+[ ] Only by calling the bound actions (`startTurn`, `rollDice`, …) — a direct PATCH of `turnStatus` is blocked
+[ ] By sending a PATCH request with the new status value
+[ ] By editing the seed CSV file while the server is running
+[ ] `@readonly` has no effect on `turnStatus`; any client can write it directly
+[VALIDATE_19]
+
+[VALIDATE_20]
+###Rule
+single-choice
+
+###Question
+The `verify.js` script runs 14 automated checks against your service. Which check specifically validates that CAP rejects a bound action called in the wrong state?
+
+###Match
+@stored-in-ims
+[ ] Check 9 — `startGame` works
+[ ] Check 10 — first player is Playing after `startGame`
+[ ] Check 11 — wrong-state rejection: calls `rollDice` on a `#Waiting` player and expects HTTP 409
+[ ] Check 14 — `$flow.previous` restores the blocked player's status
+[VALIDATE_20]

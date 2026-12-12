@@ -1,0 +1,58 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What role does the SAP Knowledge Graph play in enabling Joule and AI agents in an enterprise context?
+
+###Match
+@stored-in-ims
+[ ] It replaces the need for enterprise applications by storing all business logic directly.
+[ ] It provides the semantic backbone that helps AI agents discover the right data, understand entity relationships, and deliver grounded answers.
+[ ] It serves as a user interface layer that formats AI-generated responses for end users.
+[ ] It acts exclusively as a data lake for unstructured document storage.
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What is the programming language in which the Generative AI Toolkit for SAP HANA Cloud. hana-ai, is written?
+
+###Match
+@stored-in-ims
+[ ] ABAP
+[ ] JavaScript
+[ ] Go
+[ ] Python
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Choose the tool options that accelerate Customers BW journey to SAP Business Data Cloud
+
+###Match
+@stored-in-ims
+[ ] Data Product Generator for SAP Business Data Cloud
+[ ] Query Template Generator for SAP Business Data Cloud
+[ ] SAP Business Warehouse application Migration Assistant
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Which one of these handle how data is represented in-memory?
+
+###Match
+@stored-in-ims
+[ ] Apache Arrow
+[ ] Apache Iceberg
+[ ] Apache Parquet
+[ ] Apache Polaris
+[VALIDATE_4]

@@ -1,0 +1,72 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Together, @cap-js/mcp-server and capire/skills improve AI-assisted CAP development by:
+
+###Match
+@stored-in-ims
+[ ] Replacing @sap/cds-dk with tools that coding assistants can run automatically
+[ ] Giving AI tools context about your own project structure AND ready-made CAP domain expertise
+[ ] Hosting your CDS models in a shared cloud vector database that all developers on your team can query
+[ ] Adding real-time type-checking and validation to CDS definitions at runtime before deployment
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which package can be used to create agents with cap?
+
+###Match
+@stored-in-ims
+[ ] @cap-js/a2a
+[ ] @cap-js/agents
+[ ] @cap-js/ai
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+WebMCP requires developers to spin up a standalone, backend JSON-RPC server similar to traditional MCP?
+
+###Match
+
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What does MCP stand for?
+
+###Match
+@stored-in-ims
+[ ] Machine Communication Platform
+[ ] Model Context Protocol
+[ ] Multi-Cloud Processing
+[ ] Model Control Program
+[VALIDATE_4]
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which of the following is NOT an advantage of SAPUI5 flexibility?
+
+###Match
+@stored-in-ims
+[ ] Easier upgrades, changes stored as deltas
+[ ] No predefined extension points needed
+[ ] No modification of SAP standard
+[ ] Higher TCO for extensions
+[VALIDATE_5]

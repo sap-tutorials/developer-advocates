@@ -1,0 +1,86 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What’s the namespace of the JSX runtime UI5 library?
+
+###Match
+@stored-in-ims
+[ ] jsx.ui5.runtime
+[ ] ui5.jsx
+[ ] ui5.community.jsx.runtime
+[ ] jsx
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which other framework than CAP did I use for building code based agents on BTP?
+
+###Match
+@stored-in-ims
+[ ] Mastra
+[ ] CrewAI
+[ ] PydanticAI
+[ ] smolagents
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What annotation do you have to assign to a CDS data service to enable it for data federation via synonyms?
+###Match
+@stored-in-ims
+[ ] @synonym
+[ ] @data.product: 'via-synonym'
+[ ] @federation: synonym
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+How were the SAP Fiori app changes made during the live prompts?
+
+###Match
+@stored-in-ims
+[ ] By using MCP servers and skills
+[ ] By copying code from a public forum
+[ ] By manually editing every file line by line
+[ ] By exporting from a spreadsheet
+[VALIDATE_4]
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+You want a CAP service on BTP to read data from an on-premise ECC system. Which of these is NOT required?
+###Match
+@stored-in-ims
+[ ] Cloud Connector
+[ ] A destination on BTP
+[ ] An OData service exposed by Gateway
+[ ] SAP HANA
+[VALIDATE_5]
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which CAP Plugin is used for the Unified Inbox?
+
+###Match
+@stored-in-ims
+[ ] @cap-js/attachments
+[ ] @cap-js/notifications
+[ ] @cap-js/telemetry
+[ ] @cap-js-community/websocket
+[VALIDATE_6]

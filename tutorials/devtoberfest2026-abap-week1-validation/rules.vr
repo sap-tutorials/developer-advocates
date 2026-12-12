@@ -1,0 +1,43 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What is the purpose of the ABAP Processing Center?
+
+###Match
+@stored-in-ims
+[ ] A new way of implementing Fiori Apps
+[ ] A monitoring tool for all protocols such as SOAP, IDOC, OData.
+[ ] A way to implement business processes - single or multi step including monitoring of the execution.
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which of the following statements is NOT true?
+
+###Match
+@stored-in-ims
+[ ] If a generic structure has no deep component, it is considered flat.
+[ ] A move involving generic structures does not enforce matching component names.
+[ ] Accessing components of generic structures is faster than a dynamic access.
+[ ] Exactly two of the statements above are true.
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+When enabling collaborative draft for a table-based RAP business object, what new draft action must be added to the behavior definition (BDEF)?
+
+###Match
+@stored-in-ims
+[ ] lock
+[ ] collab
+[ ] share
+[ ] merge
+[VALIDATE_3]

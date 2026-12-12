@@ -1,0 +1,44 @@
+[VALIDATE_1]
+###Rule
+single-choice 
+
+###Question
+Which feature can be used to update a UI when an asynchronous process is started that updates the RAP business object itself?
+
+###Match
+@stored-in-ims
+[ ] Global side effect
+[ ] Side effects for events
+[ ] Asynchronous side effect
+[ ] All of the above
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Where do you start the Hierarchy Generator?
+
+###Match
+@stored-in-ims
+[ ] Dimension
+[ ] Cube
+[ ] Query
+[ ] Database Table
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+A customer wants to integrate AI into their heavily-used, ABAP-based goods receipt process so that warehouse clerks get instant suggestions right inside the app, without changing how they work. Which approach would you recommend?
+
+###Match
+@stored-in-ims
+[ ] Rebuild the process in Python to access AI models directly
+[ ] Wait for SAP to deliver a standard AI feature for this process
+[ ] Agentic Orchestration via Joule
+[ ] Embedded AI using the ABAP AI SDK
+[VALIDATE_3]

@@ -1,0 +1,43 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which tool can be used to migrate database schemas?
+
+###Match
+@stored-in-ims
+[ ] almbook
+[ ] alembic
+[ ] sqlalchemy-migrate
+[ ] migr-hana
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What pillar of SAP Business AI Platform you find SAP Business Data Cloud in?
+
+###Match
+@stored-in-ims
+[ ] Build
+[ ] Contextualize and Reason​
+[ ] Govern
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which statement is false?
+
+###Match
+@stored-in-ims
+[ ] Parquet stores that data as columns
+[ ] Iceberg maintains metadata that can be used to skip data files
+[ ] Iceberg is a running service
+[ ] Parquet row groups enable engines to skip chunks of records
+[VALIDATE_3]

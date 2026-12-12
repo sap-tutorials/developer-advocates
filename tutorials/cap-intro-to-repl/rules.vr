@@ -1,0 +1,14 @@
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+After starting a CAP server with .run, you explored the variables that had been injected into the REPL's global context. What was the object type of the Main variable?
+
+###Match
+@stored-in-ims
+[ ] CAPApplication
+[ ] Application
+[ ] MainService
+[ ] ApplicationService
+[VALIDATE_7]

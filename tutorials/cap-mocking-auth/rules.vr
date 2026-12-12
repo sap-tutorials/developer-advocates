@@ -1,0 +1,16 @@
+[VALIDATE_12]
+###Rule
+single-choice
+
+###Question
+According to the Capire documentation section on Authentication Strategies, what is the default strategy used in production?
+
+###Match
+@stored-in-ims
+[ ] Dummy
+[ ] Mocked
+[ ] JWT-based
+[ ] XSUAA-based
+[ ] IAS-based
+[ ] Custom
+[VALIDATE_12]

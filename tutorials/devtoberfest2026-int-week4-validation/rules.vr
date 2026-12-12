@@ -1,0 +1,48 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+ 
+###Question
+Which of the following are supported container platforms for Edge Integration Cell?
+ 
+###Match
+@stored-in-ims
+[ ] Microsoft Azure Kubernetes Service on Microsoft Azure
+[ ] K3s
+[ ] Amazon Elastic Kubernetes Service EC2 on Amazon Web Services (AWS)
+[ ] Google Kubernetes Engine on Google Cloud Platform (GCP)
+[ ] SUSE Rancher Kubernetes Engine
+[ ] Red Hat OpenShift
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which adapter should you use for iflows communicating synchronously within the same tenant?
+
+###Match
+@stored-in-ims
+[ ] HTTPS
+[ ] SOAP
+[ ] ProcessDirect
+[ ] OData
+[ ] RFC
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+ 
+###Question
+Which SAP systems can be event-enabled with Event Add-on for ERP?
+ 
+###Match
+@stored-in-ims
+[ ] SAP S/4HANA on-premise
+[ ] SAP S/4HANA Private Cloud Edition
+[ ] SAP S/4HANA Public Cloud Edition
+[ ] SAP ECC
+[ ] SAP SuccessFactors
+[VALIDATE_3]
