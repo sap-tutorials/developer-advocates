@@ -6,7 +6,8 @@ single-choice
 What is the username in the Basic Authentication detail (the Authorization header) in the autowired MCP server configuration for OpenCode?
 
 ###Match
-[x] alice
+@stored-in-ims
+[ ] alice
 [ ] bob
 [ ] carol
 [ ] dave
