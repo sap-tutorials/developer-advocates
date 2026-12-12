@@ -1,0 +1,140 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Asaf provides 2 commands to help reduce the context and therefore reduce tokens used.
+
+###Match
+@stored-in-ims
+[ ] /compact
+[ ] /reduce
+[ ] /delete
+[ ] /deleteContext
+[ ] /clear
+[ ] /refactor
+[ ] /clearContext
+[ ] /remodel
+[ ] /context
+[ ] /condense
+[VALIDATE_1]
+
+
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What are some ways to reduce token use and cost?
+
+###Match
+@stored-in-ims
+[ ] Reduce the context that is sent with the prompt
+[ ] Use the correct model for the current task
+[ ] Don't ask the model to return information you already have or don't need
+[ ] Don't drip-feed requests, give all tasks all together
+[ ] Delete the context when starting a new task
+[VALIDATE_1]
+
+
+
+
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Venu showed (in a slide) that SAP Managed n8n would include n8n core nodes, 3rd-party nodes, and several SAP-specific nodes. Which of the following SAP-specific nodes were listed?
+
+###Match
+@stored-in-ims
+[ ] SAP Application Nodes
+[ ] SAP Agent Node
+[ ] SAP AI Core Node
+[ ] SAP Human in the Loop Node
+[ ] SAP Workflow Node
+[ ] SAP ABAP Node
+[ ] SAP S/4HANA Connector Node
+[ ] SAP BTP Node
+[ ] SAP Integration Node
+[ ] SAP iFlow Node
+[VALIDATE_2]
+
+
+
+
+
+[VALIDATE_3]
+###Rule
+exact-match
+
+###Question
+In Oli's demo, he created a workflow that is triggered when he receives a message from what app?
+
+###Match
+@stored-in-ims
+[VALIDATE_3]
+
+
+[VALIDATE_3]
+###Rule
+text
+
+###Question
+What was the purpose of the first workflow that Oli created using an AI agent?
+
+###Match
+@stored-in-ims
+###Grading
+ai-judged
+
+[VALIDATE_3]
+
+
+
+
+
+
+
+[VALIDATE_4]
+###Rule
+exact-match
+
+###Question
+Sascha, in describing how SAP customers use n8n in their SAP landscape, starts his talk by saying that in 18 years there was one question that never went away. What is that question? 
+
+###Match
+@stored-in-ims
+###Grading
+ai-judged
+
+[VALIDATE_4]
+
+
+
+
+
+
+
+
+
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+When should agents use TFMs?
+
+###Match
+@stored-in-ims
+[ ] When they need to parse tables
+[ ] When they need to answer questions about data present in tables
+[ ] When they need to make predictions based on tabular data
+[ ] To predict values of new rows in tables
+[VALIDATE_5]
+

@@ -1,0 +1,57 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What does CDS-Oyster allow you to do in CAP?
+
+###Match
+@stored-in-ims
+[ ] Extend multi-tenant Cap applications with custom written code
+[ ] Upload  Javascript directly to a CAP runtime
+[ ] Allow the safe and isolated execution of custom code within a WebAssembly sandbox
+[ ] Directly manipulate own and other tenant's data and access system resources
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+In the September 2026 release notes for CAP, in the usual place in Capire, we learn in the "Capire 4 AI Evolution" section about an alternative documentation representation, specifically designed for better consumption and comprehension by LLMs. What is that representation?
+
+###Match
+@stored-in-ims
+[ ] Markdown
+[ ] PDF
+[ ] JPG/JPEG
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What pattern does CAP use that makes it easy to make plugins and keep your code DRY?
+###Match
+@stored-in-ims
+[ ] Singleton Pattern
+[ ] Factory Pattern
+[ ] Sewing Pattern
+[ ] Adapter Pattern
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+In the session demo, which AI capability was used to automatically extract contact details from a business card image?
+
+###Match
+@stored-in-ims
+[ ] A custom OData function import
+[ ] MDK Chat Completion action
+[ ] A JavaScript rule calling the SAP AI Core SDK
+[ ] MDK Read OData Service action
+[VALIDATE_4]

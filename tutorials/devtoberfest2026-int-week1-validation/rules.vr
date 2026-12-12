@@ -1,0 +1,43 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which SAP API did we create an MCP server for?
+
+###Match
+@stored-in-ims
+[ ] Sales Order API
+[ ] Business Partner API
+[ ] Flights API
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which adapter in SAP Cloud Integration is the focus of this session?
+
+###Match
+@stored-in-ims
+[ ] AI adapter
+[ ] HTTP adapter
+[ ] SFTP adapter
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+How has integration evolved in the agentic era?
+
+###Match
+@stored-in-ims
+[ ] AI agents discover and invoke tools autonomously ar runtime
+[ ] Integration = connecting systems
+[ ] Integration = enabling autonomous action
+[ ] Agents decide what to call without human involvement
+[ ] Predictable, one-to-one connections and controlled flows
+[VALIDATE_3]

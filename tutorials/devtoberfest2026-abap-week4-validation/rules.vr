@@ -1,0 +1,55 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What does the ABAP AI SDK powered by ISLM not yet offer?
+
+###Match
+@stored-in-ims
+[ ] Unified APIs and error handling
+[ ] Support for SAP RPT models
+[ ] Support for LLM functions calls
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What are valid authorization checks for modifying operations (Create / Update / Delete)?
+###Match
+@stored-in-ims
+[ ] Precheck,Global Authorization,Instance Authorization
+[ ] Global Authorization, Intermediate Check, Worldwide Check
+[ ] Instance Authorization
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which of the following statements about CDS cardinality specifications are true?
+
+###Match
+@stored-in-ims
+[ ] Cardinality specifications are only for documentation purposes; they will not be evaluated during optimization.
+[ ] If no cardinality is specified for an association, the default cardinality is many-to-many.
+[ ] An incorrect cardinality specification can lead to wrong or unexpected query results because the optimizer uses the cardinality definition for optimizations.
+[ ] Cardinality specifications are mandatory for all CDS associations and joins.
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What delivery options are available for partners that deliver side-by-side extensions developed in ABAP Cloud?
+
+###Match
+@stored-in-ims
+[ ] On-premise delivery and cloud delivery
+[ ] Software delivery and service delivery
+[ ] Standard delivery and premium delivery
+[VALIDATE_4]

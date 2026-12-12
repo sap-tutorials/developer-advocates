@@ -1,0 +1,73 @@
+[VALIDATE_1]
+###Rule
+single-choice 
+
+###Question
+Which statement best describes the overall approach to custom code migration from SAP ECC to SAP S/4HANA as presented in this session? 
+
+###Match
+@stored-in-ims
+[ ] All custom code adaptation must take place after the S/4HANA system conversion, using the ABAP test cockpit to identify and fix issues.
+[ ] AI-based tools support both project managers (via the Custom Code Migration App on SAP BTP) and developers (via ABAP development tools in Eclipse) across the entire migration journey — including the ability to apply selected fixes directly on the ECC system before conversion.
+[ ] The S/4HANA Custom Code Migration Agent fully automates the entire migration process without requiring any human involvement.
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What year was “ABAP in the Cloud” first released?
+
+###Match
+@stored-in-ims
+[ ] 2015
+[ ] 2018
+[ ] 2021
+[ ] 2024
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What is a key advantage of using an agentic loop with skill files over a single-shot AI prompt?
+
+###Match
+@stored-in-ims
+[ ] It uses a more advanced AI model to generate higher quality ABAP code
+[ ] It generates only the essential code, skipping tests and quality checks to save time
+[ ] It enforces guardrails and phased checkpoints, producing predictable output with fewer retries thus reducing token wastage and post processing efforts
+[ ] It eliminates the need for any human involvement in the development process
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+On which agent for AI-based ABAP development does ADT for VS Code currently focus on?
+
+###Match
+@stored-in-ims
+[ ] Claude Code
+[ ] Github Copilot
+[ ] Amazon Q
+[VALIDATE_4]
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+What is the name of the interface which is recommend to be used to develop the business logic of an application job?
+
+###Match
+@stored-in-ims
+[ ] IF_APJ_DT_EXEC_OBJECT
+[ ] IF_APJ_RT_EXEC_OBJECT
+[ ] IF_APJ_RT_RUN
+[ ] IF_OO_ADT_CLASSRUN
+[VALIDATE_5]
+

@@ -1,0 +1,12 @@
+[VALIDATE_9]
+###Rule
+single-choice
+
+###Question
+If we had provided such a property but supplied an empty string ("") as the value, would we have got the same result?
+
+###Match
+@stored-in-ims
+[ ] no
+[ ] yes
+[VALIDATE_9]

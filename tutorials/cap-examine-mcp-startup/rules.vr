@@ -1,0 +1,10 @@
+[VALIDATE_10]
+###Rule
+exact-match-precise
+
+###Question
+When examining the protocol details, specifically in the results returned for the 'tools/list' request, the description of the 'query' tool illustrated the information on path expressions with an example. What was that example (just the path expression itself)?
+
+###Match
+@stored-in-ims
+[VALIDATE_10]

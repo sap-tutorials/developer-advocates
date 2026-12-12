@@ -1,0 +1,18 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which of the following modules are part of the orchestration workflow?
+
+###Match
+@stored-in-ims
+[ ] Translation
+[ ] Data Masking
+[ ] Anonymization
+[ ] Content Filtering
+[ ] Content Masking
+[ ] Prompt Optimizing
+[ ] Templating
+[ ] Grounding
+[VALIDATE_3]
