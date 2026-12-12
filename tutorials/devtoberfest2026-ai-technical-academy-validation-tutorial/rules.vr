@@ -1,0 +1,108 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What is LiteLLM?
+
+###Match
+@stored-in-ims
+[ ] A lightweight language model optimized for local inference on edge devices
+[ ] A gateway between LLM providers and AI agent frameworks
+[ ] A fine-tuning toolkit for creating custom language models
+[ ] A vector database designed for semantic search in LLM applications
+[VALIDATE_1]
+
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What format does LiteLLM use to identify a model and its provider in a single string?
+
+###Match
+@stored-in-ims
+[ ] model@provider (e.g., gemini-2.5-flash-lite@sap)
+[ ] provider:model-name (e.g., sap:gemini-2.5-flash-lite)
+[ ] provider/model-name (e.g., sap/gemini-2.5-flash-lite)
+[ ] model-name.provider (e.g., gemini-2.5-flash-lite.sap)
+[VALIDATE_2]
+
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Who received a termination letter in the exercise scenario?
+
+###Match
+@stored-in-ims
+[ ] Sophie Dubois
+[ ] Viktor Petrov
+[ ] Dr. Elena Vasquez
+[ ] Marcus Chen
+[VALIDATE_3]
+
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What does the [PREDICT] marker mean in an RPT-1 payload?
+
+###Match
+@stored-in-ims
+[ ] It specifies the algorithm the model should use for inference
+[ ] It marks the field whose value the model should predict
+[ ] It indicates the confidence threshold required for the prediction
+[ ] It defines the training data source used by the model
+[VALIDATE_4]
+
+
+[VALIDATE_5]
+###Rule
+text
+
+###Grading: ai-judged
+
+###Question
+What is the graph execution order in Exercise 06? Type the full sequence from START to END.
+
+###correctAnswer
+START → appraiser → evidence_analyst → intelligence_researcher → lead_detective → END
+
+[VALIDATE_5]
+
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+How many document chunks does the grounding service retrieve per query?
+
+###Match
+@stored-in-ims
+[ ] 3
+[ ] 10
+[ ] 5
+[ ] 1
+[VALIDATE_6]
+
+
+[VALIDATE_7]
+###Rule
+text
+
+###Grading: ai-judged
+
+###Question
+Who committed the art theft? Name the suspect(s) and briefly describe the key piece of evidence linking each one.
+
+###correctAnswer
+Sophie Dubois and Viktor Petrov. Sophie disabled the gallery alarm using her own keycard #SD-047 at 02:15 on March 15, and received a $50,000 deposit from "Meridian Consulting LLC" the day after the theft. Viktor Petrov was on a phone call with Sophie at 02:00 and was physically located 0.3 miles from the gallery at 02:15; he also has three prior convictions for art theft with an established pattern of using an inside accomplice to disable alarms.
+
+[VALIDATE_7]

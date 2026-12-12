@@ -1,0 +1,14 @@
+[VALIDATE_8]
+###Rule
+single-choice
+
+###Question
+What is the default kind for production and hybrid modes?
+
+###Match
+@stored-in-ims
+[ ] prod
+[ ] core
+[ ] aicore
+[ ] mainai
+[VALIDATE_8]

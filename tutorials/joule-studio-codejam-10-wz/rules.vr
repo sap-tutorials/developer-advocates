@@ -1,0 +1,22 @@
+[VALIDATE_1]
+###Rule
+exact-match
+
+###Question
+An artifact of SAP Build Process Automation for creating a bot (10)
+###Match
+@stored-in-ims
+[VALIDATE_1]
+
+
+[VALIDATE_2]
+###Rule
+exact-match
+
+###Question
+The software that gave SAP its start (3)
+
+###Match
+@stored-in-ims
+[VALIDATE_2]
+

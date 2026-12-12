@@ -1,0 +1,74 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which basic trial offering are you using in this exercise?
+
+###Match
+@stored-in-ims
+[ ] SAP Datasphere
+[ ] SAP Business Data Cloud
+[ ] SAP HANA Cloud
+[ ] SAP Analytics Cloud
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What are two of the restrictions of the SAP Business Data Cloud basic trial?
+
+###Match
+@stored-in-ims
+[ ] You will have access to the basic trial systems for 30 days
+[ ] You will have access to the basic trial systems for 30 days then it will be extended two times for another 30 days
+[ ] The basic trial lets users try product capabilities and features hands-on but only from a basic user perspective
+[ ] The basic trial lets users try product capabilities and features hands-on and allows them to administer their own instance
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Access to what section in the left navigation area is not given to you as a user of the the basic trial in SAP Business Data Cloud cockpit?
+
+###Match
+@stored-in-ims
+[ ] Search
+[ ] Intelligent Applications and Data Packages
+[ ] Security
+[ ] System Landscape
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What Python package did you use in the exercise to perform Business Data Cloud Connect operations, like publishing a Data Product?
+
+###Match
+@stored-in-ims
+[ ] fedml-dsp
+[ ] sap-ai-sdk-gen
+[ ] hana-ml
+[ ] sap-bdc-connect-sdk
+[VALIDATE_4]
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which IDE did you use to work with the Python code in notebooks?
+
+###Match
+@stored-in-ims
+[ ] JupyterLab
+[ ] SAP Business Application Studio (also known as "BAS")
+[ ] SAP Databricks Notebooks
+[ ] Visual Studio Code
+[VALIDATE_5]

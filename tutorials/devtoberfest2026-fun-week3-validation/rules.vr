@@ -1,0 +1,80 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+At what Klaus-Peter describes as "The Turning Point," he would go to events and people would come up to him and ask him for what?
+
+
+###Match
+@stored-in-ims
+[ ] Rub their lucky rabbit's foot
+[ ] Give them the What's New material for the next BDC release
+[ ] Give them permission to name their next child Klaus-Peter
+[ ] Pose with them for a selfie
+[ ] Offer advice on maintaining BDC
+[ ] Change the name of the current SAP data warehousing product
+[ ] The key for the BDC trial system
+[ ] BDC stickers
+[ ] SAP Data Warehouse stickers
+[VALIDATE_1]
+
+
+[VALIDATE_1]
+###Rule
+regex
+
+###Question
+Klaus-Peter says that you should not strive for perfection, but instead what? Enter 1 of the 2 words he used.
+
+###Match
+@stored-in-ims
+[VALIDATE_1]
+
+
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Josh Bentley hosted a discussion with 3 community stars from 3 different countries. Which countries?
+
+###Match
+@stored-in-ims
+[ ] New Zealand
+[ ] Germany
+[ ] Switzerland
+[ ] Italy
+[ ] France
+[ ] Australia
+[ ] Brazil
+[ ] Honduras
+[ ] USA
+[VALIDATE_2]
+
+
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Mustafa, Luiz and Patrizia talked about how they got started in the community. Patrizia said she started by consuming content, then began to follow other members, and mentioned 2 members. Which 2? 
+
+###Match
+@stored-in-ims
+[ ] Josh Bentley
+[ ] Antonio Maradiaga
+[ ] Thomas Jung
+[ ] Tammy Powlas
+[ ] Marian Zeis
+[ ] Philipp Herzig
+[ ] Moshe Naveh
+[ ] Julie Plummer
+[ ] Giovani Morelli
+[VALIDATE_2]

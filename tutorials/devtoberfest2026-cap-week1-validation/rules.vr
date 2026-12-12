@@ -1,0 +1,70 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which of the following coding agent plugins are offered for SAPUI5 development?
+
+###Match
+@stored-in-ims
+[ ] SAPUI5, UI5 Rust Conversion, UI5 Migration
+[ ] UI5, UI5 TypeScript Conversion, UI5 Modernization
+[ ] OpenUI5, UI5 Golang Conversion, UI5 Legacy Converter
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+How does CAP help lower the cost in the AI Era.
+###Match
+@stored-in-ims
+[ ] Concise models - intent, not implementation
+[ ] Less boilerplate code
+[ ] Out of the box(OOTB) Integrations
+[ ] All of the above
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which testing frameworks and libraries does the CAP CDS test library now support?
+###Match
+@stored-in-ims
+[ ] Only Jest and Mocha
+[ ] Vitest, Node Test Runner, and Chai
+[ ] Jasmine, Sinon, and AVA
+[ ] Cypress, Playwright, and Puppeteer
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+From which UI Theme Designer skill can you expect authoritative guidance on using the theme designer webapp?
+
+###Match
+@stored-in-ims
+[ ] /ui-theme-designer-design-tokens
+[ ] /ui-theme-designer-help
+[ ] /ui-theme-designer-service
+[ ] /ui-theme-designer-webapp
+[VALIDATE_4]
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+What core problem does N8N primarily solve for developers and businesses?
+###Match
+@stored-in-ims
+[ ] Hosting and deploying web applications to the cloud
+[ ] Connecting different apps and automating repetitive workflows without heavy coding
+[ ] Managing relational databases across multiple environments
+[ ] Monitoring application performance and error logging
+[VALIDATE_5]

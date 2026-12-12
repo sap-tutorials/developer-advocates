@@ -1,0 +1,50 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What instruiment was behind Rich's left shoulder as he did the session? 
+
+###Match
+@stored-in-ims
+[ ] Drum
+[ ] Keyboard
+[ ] Oboe
+[ ] Cello
+[ ] Trombone with a mute inside
+[ ] Tuba
+[ ] Guitar
+[VALIDATE_1]
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What are the 3 apps Rich showed as examples of his agentic engineering?
+
+###Match
+@stored-in-ims
+[ ] Recipe organizer
+[ ] Movie review center
+[ ] Music organizer
+[ ] CodeJam planner
+[ ] Sports betting
+[ ] Sound lab
+[ ] ERP emulator
+[VALIDATE_2]
+
+
+
+[VALIDATE_3]
+###Rule
+exact-match
+
+###Question
+What was the tool/mode that Rich added to his music app that changed the theme and the way the app talks back to him – and which he added to his personal app, with more advanced features? Write the answer properly, as it is written in the MCU.
+
+###Match
+@stored-in-ims
+[VALIDATE_3]

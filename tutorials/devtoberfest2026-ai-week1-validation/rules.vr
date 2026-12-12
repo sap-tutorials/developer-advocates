@@ -1,0 +1,73 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What key capabilities does ISLM provide for Generative AI scenarios with the Orchestration Service?
+
+###Match
+@stored-in-ims
+[ ] Document Grounding to enrich prompts with relevant business context
+[ ] Content Filtering to help ensure safe and compliant responses
+[ ] Automatic replacement of business logic with AI-driven processes
+[ ] Data Masking to protect sensitive information before it is processed by large language models
+[ ] Elimination of human oversight in decision-making
+[VALIDATE_1]
+
+
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What is true when building AI agents?
+
+###Match
+@stored-in-ims
+[ ] AI agents can use other machine learning models as tools
+[ ] AI agents can only use MCP servers as tools
+[ ] LiteLLM is an agent framework
+[ ] AI agents must be evaluated and not tested
+[ ] LiteLLM is a gateway between LLM providers and AI agent frameworks
+[ ] AI agents should be tested and evaluated
+[VALIDATE_2]
+
+
+
+
+
+[VALIDATE_3]
+###Rule
+exact-match
+
+###Question
+Christian Hoffman explained that Joule Work contaiuns 3 main work area: Conversations (essentially, an AI client where you can enter any query), Develop (where you can develop your own agents) and 1 more. What is the name of the last work area? The answer is NOT case-sensitive.
+
+
+###Match
+@stored-in-ims
+[VALIDATE_3]
+
+
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+When building a solution with Joule Studio, your solution can be made up of one of 3 types of artifacts. Select those artifacts.
+
+###Match
+@stored-in-ims
+[ ] LLM
+[ ] App
+[ ] Gateway
+[ ] Server
+[ ] Workflow
+[ ] Agent
+[VALIDATE_4]
+
+

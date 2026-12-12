@@ -1,0 +1,36 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What do you need to do as part of design time when creating a tabular orchestration workflow?
+
+###Match
+@stored-in-ims
+[ ] Upload to Object Store
+[ ] Data Destination
+[ ] Tabular Artifact
+[ ] Scenario Config
+[ ] Foundation Model Orchestration Deployment
+[ ] Tabular Orchestration Deployment
+[VALIDATE_1]
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What is Agentic Thinking in the context of Joule Work?
+
+###Match
+@stored-in-ims
+[ ] An agent harness that you can vibe code yourself
+[ ] An agent that runs in an isolated sandbox outside your computer
+[ ] A collection of skills that extend Joule Work
+[ ] A mode of Joule Work that activates an agent harness that can be extended by skills
+[VALIDATE_2]
+
+
+

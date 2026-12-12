@@ -1,0 +1,46 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What are benefits event-driven architecture can provide for agentic AI?
+
+###Match
+@stored-in-ims
+[ ] Events can be used as triggers to start up agents
+[ ] Custom wiring allows for better auditing
+[ ] Filtering on events allows for major savings on tokens
+[ ] Provides different layers of intelligence that form a nervous system
+[ ] EDA can provide real-time context to agents
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Within the role of SAP Integration Suite in agentic world, which part does MCP Gateway fit into?
+
+###Match
+@stored-in-ims
+[ ] Core
+[ ] AI Integration Foundation
+[ ] Accelerators
+[ ] New Integration Patterns
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+During the roundtable, the following subjects were discussed
+
+###Match
+@stored-in-ims
+[ ] MCP server
+[ ] Running local LLMs
+[ ] Customer expectations
+[ ] Groovy code generation
+[ ] Governance and monitoring
+[VALIDATE_3]

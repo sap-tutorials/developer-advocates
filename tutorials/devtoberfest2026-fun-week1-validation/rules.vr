@@ -1,0 +1,50 @@
+[VALIDATE_1]
+###Rule
+exact-match
+
+###Question
+Thomas discusses the complete rehaul of a website designed to help SAP developers. What is the URL of that site (just domain)?
+
+###Match
+@stored-in-ims
+[VALIDATE_1]
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which LLM (via SAP AI Core) is used to search and generate content for the new web site (for now)?
+
+###Match
+@stored-in-ims
+[ ] OpenAI GPT-5.6
+[ ] Google Gemini 3.1 Pro
+[ ] Anthropic Claude Sonnet 4.6
+[ ] Meta Llama 4
+[ ] xAI Grok 4.5
+[ ] DeepSeek DeepSeek V4
+[ ] Alibaba Qwen 3.5
+[ ] Mistral AI Mistral Large
+[ ] Moonshot AI Kimi K3
+[ ] Cohere Command A
+[VALIDATE_2]
+
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Thomas showed how you can connect the site's MCP servers to your coding agent, so that it will bring back developer information from the site. But you can also authenticate and it will bring back information about your tutorial completions and other personalized data. Which of the following can you use to authenticate?
+
+###Match
+@stored-in-ims
+[ ] API Key
+[ ] SAML 2.0
+[ ] Personal Access Token
+[ ] Basic Authentication
+[ ] SSH Keys
+[ ] OAuth
+[VALIDATE_3]

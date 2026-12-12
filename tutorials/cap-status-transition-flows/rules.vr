@@ -1,0 +1,14 @@
+[VALIDATE_11]
+###Rule
+single-choice
+
+###Question
+When examining the compiled version of the model, you saw that the 'position' element had a boolean style annotation '@readonly'. What other boolean style annotation did this element have?
+
+###Match
+@stored-in-ims
+[ ] @flow
+[ ] @status
+[ ] @flow.status
+[ ] @flow.true
+[VALIDATE_11]

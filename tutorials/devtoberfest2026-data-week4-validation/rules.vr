@@ -1,0 +1,43 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+How is the formal, system-generated record that documents the approval decision being called in SAP Business Data Cloud?
+
+###Match
+@stored-in-ims
+[ ] Access Agreement
+[ ] Data Product Contract
+[ ] Terms & Conditions
+[ ] Data Access Control
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which Statement is False?
+
+###Match
+@stored-in-ims
+[ ] Apache Polaris enables the definition of role-based access controls
+[ ] An Apache Polaris Tenant is called a Realm
+[ ] A user can have access to multiple realms
+[ ] A user can have access to multiple catalogs
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What would you use the SAP HANA Data Lake Files for?
+
+###Match
+@stored-in-ims
+[ ] Store, manage, and access large volumes of unstructured and semi-structured data at scale
+[ ] Process and analyze live data and make real-time business decisions
+[ ] To teach the fish to read SQL queries
+[VALIDATE_3]

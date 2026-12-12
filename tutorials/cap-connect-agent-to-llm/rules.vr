@@ -1,0 +1,14 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+What is this file called?
+
+###Match
+@stored-in-ims
+[ ] BEHAVIOR.md
+[ ] CUSTOM.md
+[ ] AGENTS.md
+[ ] SKILLS.md
+[VALIDATE_5]
