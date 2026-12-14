@@ -1,10 +1,10 @@
 ---
 auto_validation: true
-time: 5
+time: 10
 author_name: Thomas Jung
 author_profile: https://github.com/jung-thomas
-tags: [ tutorial>beginner, software-product>sap-build-process-automation, topic>cloud ]
-primary_tag: software-product>sap-build-process-automation
+tags: [ tutorial>beginner, technology-platform>sap-build-process-automation ]
+primary_tag: technology-platform>sap-build-process-automation
 parser: v2
 ---
 
@@ -26,7 +26,7 @@ parser: v2
 
 This tutorial will guide you through the steps to access your SAP Build Process Automation Basic Trial environment. The trial provides a hands-on experience with SAP Build Process Automation's capabilities.
 
-### Access the trial page
+### Access the trial page {time=4m}
 
 1. Navigate to the [SAP Build Process Automation Trial page](https://www.sap.com/products/technology-platform/process-automation/trial.html)
 
@@ -42,17 +42,17 @@ This tutorial will guide you through the steps to access your SAP Build Process 
 
 3. You'll be redirected to the SAP BTP Cockpit.
 
-    >**What to expect:** Activating the Basic Trial is email-based and can take a few minutes. After you click **Try now**, wait for the confirmation email described in the next step — there's no need to refresh the page.
+    >**What to expect:** Activating the Basic Trial is email-based and can take a few minutes. After you click :ui[Try now]{type=button}, wait for the confirmation email described in the next step — there's no need to refresh the page.
 
-### Verify Trial Access
+### Verify Trial Access {time=2m}
 
-1. In a few minutes you will receive an email confirmation with your credentials to access the basic trial. Click on **Start your basic trial** in the email.
+1. In a few minutes you will receive an email confirmation with your credentials to access the basic trial. Click on :ui[Start your basic trial]{type=button} in the email.
 
     ![Email confirmation](images/email-confirmation.png)
 
     >**Don't see the email?** Check your spam or junk folder and allow a few minutes for delivery. Make sure you completed the login in the previous step with the same SAP account.
 
-### Open the Process Automation workbook
+### Open the Process Automation workbook {time=2m}
 
 1. Click on the **Process Automation** tile in your BTP Cockpit.
 
@@ -60,11 +60,11 @@ This tutorial will guide you through the steps to access your SAP Build Process 
 
     ![Basic Trials interface](images/basic-trials.png)
 
-3. Once in the Workbook, click **Start Workbook**.
+3. Once in the Workbook, click :ui[Start Workbook]{type=button}.
 
     ![Start Workbook](images/start-workbook.png)
 
-### Reach the Build Lobby
+### Reach the Build Lobby {time=2m}
 
 1. In the first step of the workbook, you will find a link to the SAP Build Lobby. Click this link.
 
@@ -76,7 +76,7 @@ This tutorial will guide you through the steps to access your SAP Build Process 
 
     ![Build Lobby](images/build-lobby.png)
 
-### Next Steps
+### Next Steps {time=2m}
 
 You have now successfully:
 
